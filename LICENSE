@@ -1,0 +1,89 @@
+Pinger — Lisans Sözleşmesi / License Agreement
+Telif Hakkı / Copyright (c) 2026 Eralp Şimşek. Tüm hakları saklıdır. / All rights reserved.
+
+========================================================================
+TÜRKÇE
+========================================================================
+Pinger ("Yazılım") Eralp Şimşek'e ("Yapımcı") aittir. Yazılımın tüm fikri
+mülkiyet hakları Yapımcı'da kalır; bu sözleşme size yalnızca aşağıdaki sınırlı
+kullanım hakkını verir.
+
+1. Kullanım izni. Yazılımı, Yapımcı'nın yayımladığı kurulum dosyasıyla, kişisel
+   veya kurumsal amaçla ücretsiz olarak kurabilir ve kullanabilirsiniz.
+
+2. Yasaklar. Yapımcı'nın yazılı izni olmadan:
+   a) Yazılımı veya herhangi bir parçasını değiştiremez, uyarlayamaz, çeviremez
+      ya da ondan türev çalışma oluşturamazsınız;
+   b) Yazılımı tersine mühendislik, kaynak koda dönüştürme (decompile) veya
+      çözümleme (disassemble) yoluyla incelemeye çalışamazsınız (yürürlükteki
+      kanunun açıkça izin verdiği haller dışında);
+   c) Yazılımı kiralayamaz, satamaz, alt lisans veremez, başka bir ad veya
+      marka altında ya da değiştirilmiş biçimde dağıtamaz veya yayımlayamazsınız;
+   d) Yazılımdaki telif, marka ve yapımcı bildirimlerini kaldıramaz veya
+      değiştiremezsiniz.
+   Değiştirilmemiş kurulum dosyasını Yapımcı'nın resmi indirme bağlantısını
+   paylaşarak başkalarına önerebilirsiniz.
+
+3. Güncellemeler. Yazılım, Yapımcı'nın resmi sürüm sayfasından güncelleme
+   denetleyebilir ve indirebilir. Güncellemeler de bu sözleşmeye tabidir.
+
+4. Üçüncü taraf bileşenler. Yazılım, kendi açık kaynak lisanslarıyla dağıtılan
+   bileşenler içerir (THIRD-PARTY-NOTICES.txt). Bu bileşenler için o lisanslar
+   geçerlidir; bu sözleşme o lisansların size tanıdığı hakları kısıtlamaz.
+
+5. Garanti yoktur. Yazılım "OLDUĞU GİBİ" sunulur. Ticari elverişlilik, belirli
+   bir amaca uygunluk veya ihlal etmeme dahil hiçbir açık ya da örtük garanti
+   verilmez. Ağ izleme sonuçları ve uyarılar bilgi amaçlıdır.
+
+6. Sorumluluğun sınırlanması. Yürürlükteki kanunun izin verdiği en geniş ölçüde,
+   Yapımcı; Yazılımın kullanımından veya kullanılamamasından doğan doğrudan ya da
+   dolaylı hiçbir zarardan (veri kaybı, iş kesintisi, kaçırılan uyarı dahil)
+   sorumlu tutulamaz.
+
+7. Sona erme. Bu koşullara uymamanız halinde kullanım izniniz kendiliğinden sona
+   erer; Yazılımı silmeniz gerekir.
+
+8. Uygulanacak hukuk. Bu sözleşmeye Türkiye Cumhuriyeti kanunları uygulanır.
+
+========================================================================
+ENGLISH
+========================================================================
+Pinger (the "Software") is owned by Eralp Şimşek (the "Author"). All
+intellectual property rights in the Software remain with the Author; this
+agreement grants you only the limited right of use described below.
+
+1. Permission. You may install the Software from the installer published by the
+   Author and use it free of charge for personal or business purposes.
+
+2. Restrictions. Without the Author's written permission you may not:
+   a) modify, adapt, translate or create derivative works of the Software or
+      any part of it;
+   b) reverse engineer, decompile or disassemble the Software, except where
+      applicable law expressly permits it;
+   c) rent, sell, sublicense, or distribute or publish the Software under another
+      name or brand or in modified form;
+   d) remove or alter any copyright, trademark or authorship notices.
+   You may recommend the unmodified installer to others by sharing the Author's
+   official download link.
+
+3. Updates. The Software may check for and download updates from the Author's
+   official release page. Updates are covered by this agreement.
+
+4. Third-party components. The Software includes components distributed under
+   their own open-source licenses (THIRD-PARTY-NOTICES.txt). Those licenses apply
+   to those components, and nothing here limits the rights they grant you.
+
+5. No warranty. The Software is provided "AS IS", without warranty of any kind,
+   express or implied, including merchantability, fitness for a particular
+   purpose and non-infringement. Monitoring results and alerts are informational.
+
+6. Limitation of liability. To the maximum extent permitted by applicable law,
+   the Author is not liable for any direct or indirect damages (including data
+   loss, business interruption or missed alerts) arising from the use of, or
+   inability to use, the Software.
+
+7. Termination. Your permission ends automatically if you fail to comply with
+   these terms; you must then delete the Software.
+
+8. Governing law. This agreement is governed by the laws of the Republic of
+   Türkiye. If the Turkish and English texts differ, the Turkish text prevails.

@@ -1,0 +1,60 @@
+Pinger — Üçüncü taraf bileşenler / Third-party notices
+Pinger aşağıdaki açık kaynak bileşenleri içerir. Her biri kendi lisansıyla dağıtılır.
+Pinger includes the following open-source components, each under its own license.
+
+------------------------------------------------------------------------
+Bootstrap 5.3.3 — MIT License
+Copyright (c) 2011-2024 The Bootstrap Authors
+https://github.com/twbs/bootstrap/blob/main/LICENSE
+
+Bootstrap Icons 1.11.3 — MIT License
+Copyright (c) 2019-2024 The Bootstrap Authors
+https://github.com/twbs/icons/blob/main/LICENSE
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+------------------------------------------------------------------------
+Manrope — SIL Open Font License 1.1
+Copyright 2018 The Manrope Project Authors (https://github.com/sharanda/manrope)
+
+Roboto Mono — SIL Open Font License 1.1
+Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)
+
+  The fonts are bundled unmodified. Full license text:
+  https://openfontlicense.org/open-font-license-official-text/
+
+------------------------------------------------------------------------
+pywebview — BSD 3-Clause License
+Copyright (c) 2014-2024, Roman Sirokov and contributors
+https://github.com/r0x0r/pywebview/blob/master/LICENSE.md
+
+proxy_tools — BSD License · bottle — MIT License (Copyright (c) 2009-2024, Marcel Hellkamp)
+pythonnet — MIT License (Copyright (c) 2006-2024 the contributors of the Python.NET project)
+keyring (macOS) — MIT License (Copyright Jason R. Coombs)
+
+------------------------------------------------------------------------
+Python 3.11 — Python Software Foundation License Version 2
+Copyright (c) 2001-2024 Python Software Foundation. All rights reserved.
+https://docs.python.org/3/license.html
+
+PyInstaller bootloader — GPL 2.0 with the PyInstaller exception, which allows
+distributing bundled applications under any license.
+https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+
+Microsoft Edge WebView2 Runtime — provided by Windows, not redistributed.
