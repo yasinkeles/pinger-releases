@@ -37,7 +37,7 @@ Liste, tek hedef, iki nokta, ızgara, kompakt şerit, grafik ve terminal görün
 | | |
 |---|---|
 | **Koyu tema / Dark theme**<br>![Koyu tema](docs/izleme-koyu.png) | **Widget oluşturma / New widget**<br>![Yeni widget](docs/widget-ekle.png) |
-| **Terminaller / Terminals**<br>![Terminaller](docs/terminaller.png) | **Zamanlanmış raporlar / Scheduled reports**<br>![Zamanlamalar](docs/zamanlamalar.png) |
+| **Gömülü terminaller, SSH / Embedded terminals, SSH**<br>![Terminaller](docs/terminaller.png) | **Zamanlanmış raporlar / Scheduled reports**<br>![Zamanlamalar](docs/zamanlamalar.png) |
 | **Görünüm ayarları / Appearance**<br>![Görünüm](docs/gorunum.png) | **Hakkında ve güncellemeler / About & updates**<br>![Hakkında](docs/hakkinda.png) |
 
 ### Kurulum / Setup
